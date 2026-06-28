@@ -1,6 +1,8 @@
 # Dinesh Naik N — Professional Portfolio
 
-🚀 **Live Website**: [Deploy to see your live URL]
+🚀 **Live Website**: [https://dini7676.github.io/Profilo/](https://dini7676.github.io/Profilo/)
+
+📂 **GitHub Repo**: [github.com/Dini7676/Profilo](https://github.com/Dini7676/Profilo)
 
 A premium, dark-mode portfolio website showcasing data science & ML engineering expertise, featuring AI-powered career tools.
 

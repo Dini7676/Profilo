@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dineshnaikn.netlify.app/sitemap.xml
+Sitemap: https://dini7676.github.io/Profilo/sitemap.xml
